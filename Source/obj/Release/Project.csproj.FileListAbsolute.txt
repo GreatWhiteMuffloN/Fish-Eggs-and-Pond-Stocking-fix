@@ -1,0 +1,15 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Source\obj\Release\Project.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Source\obj\Release\Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Source\obj\Release\Project.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Assemblies\FishEggs.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Assemblies\FishEggs.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Source\obj\Release\FishEggs.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Source\obj\Release\FishEggs.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FishEggs\Source\obj\Release\Project.sourcelink.json
+C:\Users\chli\Documents\Source\obj\Release\FishEggs.dll
+C:\Users\chli\Documents\Source\obj\Release\FishEggs.pdb
+C:\Users\chli\Documents\Assemblies\FishEggs.dll
+C:\Users\chli\Documents\Assemblies\FishEggs.pdb
+C:\Users\chli\Documents\Source\obj\Release\Project.csproj.AssemblyReference.cache
+C:\Users\chli\Documents\Source\obj\Release\Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chli\Documents\Source\obj\Release\Project.csproj.CoreCompileInputs.cache
